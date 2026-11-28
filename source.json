@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.1.2",
+          "buildVersion": "8",
+          "date": "2026-11-28T14:34:49Z",
+          "localizedDescription": "https por defecto para dominios completos",
+          "downloadURL": "https://github.com/rbc33/OdysseusClient/releases/download/v1.1.2/com.rbc33.odysseus.ipa",
+          "size": 193257,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.1.1",
           "buildVersion": "7",
           "date": "2026-11-26T18:34:55Z",
@@ -83,11 +92,11 @@
           "NSMicrophoneUsageDescription": "Para el dictado por voz en Odysseus."
         }
       },
-      "version": "1.1.1",
-      "versionDate": "2026-11-26T18:34:55Z",
-      "versionDescription": "Servidor configurable sin valor por defecto",
-      "downloadURL": "https://github.com/rbc33/OdysseusClient/releases/download/v1.1.1/com.rbc33.odysseus.ipa",
-      "size": 188216
+      "version": "1.1.2",
+      "versionDate": "2026-11-28T14:34:49Z",
+      "versionDescription": "https por defecto para dominios completos",
+      "downloadURL": "https://github.com/rbc33/OdysseusClient/releases/download/v1.1.2/com.rbc33.odysseus.ipa",
+      "size": 193257
     }
   ],
   "news": []
